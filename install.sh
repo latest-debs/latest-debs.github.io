@@ -81,10 +81,10 @@ case "${ID:-}" in debian|ubuntu) ;; *)
 esac
 
 # Map distro codenames downstream from Debian or Ubuntu
-if [ -n "$UBUNTU_CODENAME" ]; then
+if [ -n "${UBUNTU_CODENAME:-}" ]; then
   # Get name from LinuxMint (based on Ubuntu)
   CODENAME="$UBUNTU_CODENAME"
-elif [ -n "$DEBIAN_CODENAME" ]; then
+elif [ -n "${DEBIAN_CODENAME:-}" ]; then
   # Get name from LinuxMint LMDE (based on Debian)
   CODENAME="$DEBIAN_CODENAME"
 else
