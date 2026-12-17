@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:08:57Z",
+  "generated_at": "2026-12-17T19:36:11Z",
   "repos": [
     {
       "name": "latest-debs.github.io",
@@ -8,8 +8,8 @@
       "conclusion": null,
       "status": "in_progress",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/latest-debs.github.io/actions/runs/50071895247",
-      "created_at": "2026-12-17T14:08:47Z"
+      "run_url": "https://github.com/latest-debs/latest-debs.github.io/actions/runs/50139967518",
+      "created_at": "2026-12-17T19:35:53Z"
     },
     {
       "name": "apt-repo",
@@ -48,8 +48,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/nushell-debian/actions/runs/50028550796",
-      "created_at": "2026-12-17T10:11:12Z"
+      "run_url": "https://github.com/latest-debs/nushell-debian/actions/runs/50120152603",
+      "created_at": "2026-12-17T17:58:05Z"
     },
     {
       "name": "buf-debian",
@@ -58,8 +58,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/buf-debian/actions/runs/50028062086",
-      "created_at": "2026-12-17T10:08:33Z"
+      "run_url": "https://github.com/latest-debs/buf-debian/actions/runs/50120083072",
+      "created_at": "2026-12-17T17:57:44Z"
     },
     {
       "name": "vicinae-debian",
@@ -88,8 +88,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/workmux-debian/actions/runs/50028083892",
-      "created_at": "2026-12-17T10:08:40Z"
+      "run_url": "https://github.com/latest-debs/workmux-debian/actions/runs/50120088424",
+      "created_at": "2026-12-17T17:57:47Z"
     },
     {
       "name": "uncloud-debian",
@@ -98,8 +98,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/uncloud-debian/actions/runs/50027886601",
-      "created_at": "2026-12-17T10:07:34Z"
+      "run_url": "https://github.com/latest-debs/uncloud-debian/actions/runs/50120083477",
+      "created_at": "2026-12-17T17:57:45Z"
     },
     {
       "name": "oh-my-posh-debian",
@@ -108,8 +108,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/oh-my-posh-debian/actions/runs/50026651351",
-      "created_at": "2026-12-17T10:00:56Z"
+      "run_url": "https://github.com/latest-debs/oh-my-posh-debian/actions/runs/50119916045",
+      "created_at": "2026-12-17T17:56:53Z"
     },
     {
       "name": "herdr-debian",
@@ -188,8 +188,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/trivy-debian/actions/runs/50027928087",
-      "created_at": "2026-12-17T10:07:48Z"
+      "run_url": "https://github.com/latest-debs/trivy-debian/actions/runs/50120072804",
+      "created_at": "2026-12-17T17:57:40Z"
     },
     {
       "name": "scc-debian",
@@ -218,8 +218,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/fastfetch-debian/actions/runs/50027476410",
-      "created_at": "2026-12-17T10:05:24Z"
+      "run_url": "https://github.com/latest-debs/fastfetch-debian/actions/runs/50119992113",
+      "created_at": "2026-12-17T17:57:16Z"
     },
     {
       "name": "gum-debian",
@@ -238,8 +238,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/mise-debian/actions/runs/50027301963",
-      "created_at": "2026-12-17T10:04:28Z"
+      "run_url": "https://github.com/latest-debs/mise-debian/actions/runs/50119981745",
+      "created_at": "2026-12-17T17:57:13Z"
     },
     {
       "name": "gh-debian",
@@ -248,8 +248,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/gh-debian/actions/runs/50028057431",
-      "created_at": "2026-12-17T10:08:31Z"
+      "run_url": "https://github.com/latest-debs/gh-debian/actions/runs/50120083049",
+      "created_at": "2026-12-17T17:57:44Z"
     },
     {
       "name": "neovim-debian",
@@ -258,8 +258,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/neovim-debian/actions/runs/50027343239",
-      "created_at": "2026-12-17T10:04:42Z"
+      "run_url": "https://github.com/latest-debs/neovim-debian/actions/runs/50119980783",
+      "created_at": "2026-12-17T17:57:13Z"
     },
     {
       "name": "zellij-debian",
@@ -298,8 +298,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/difftastic-debian/actions/runs/50026163213",
-      "created_at": "2026-12-17T09:58:15Z"
+      "run_url": "https://github.com/latest-debs/difftastic-debian/actions/runs/50119815298",
+      "created_at": "2026-12-17T17:56:23Z"
     },
     {
       "name": "k6-debian",
@@ -308,8 +308,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/k6-debian/actions/runs/50028399250",
-      "created_at": "2026-12-17T10:10:24Z"
+      "run_url": "https://github.com/latest-debs/k6-debian/actions/runs/50120130515",
+      "created_at": "2026-12-17T17:57:59Z"
     },
     {
       "name": "rclone-debian",
@@ -328,8 +328,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/zed-debian/actions/runs/50026230025",
-      "created_at": "2026-12-17T09:58:38Z"
+      "run_url": "https://github.com/latest-debs/zed-debian/actions/runs/50119827945",
+      "created_at": "2026-12-17T17:56:26Z"
     },
     {
       "name": "act-debian",
@@ -348,8 +348,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/pnpm-debian/actions/runs/50026367128",
-      "created_at": "2026-12-17T09:59:26Z"
+      "run_url": "https://github.com/latest-debs/pnpm-debian/actions/runs/50119850420",
+      "created_at": "2026-12-17T17:56:33Z"
     },
     {
       "name": "superfile-debian",
@@ -378,8 +378,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/fresh-editor-debian/actions/runs/50026638416",
-      "created_at": "2026-12-17T10:00:52Z"
+      "run_url": "https://github.com/latest-debs/fresh-editor-debian/actions/runs/50119897836",
+      "created_at": "2026-12-17T17:56:47Z"
     },
     {
       "name": "gitui-debian",
@@ -398,8 +398,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/jj-debian/actions/runs/50027341474",
-      "created_at": "2026-12-17T10:04:41Z"
+      "run_url": "https://github.com/latest-debs/jj-debian/actions/runs/50119980092",
+      "created_at": "2026-12-17T17:57:12Z"
     },
     {
       "name": "git-delta-debian",
@@ -408,8 +408,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/git-delta-debian/actions/runs/50027925456",
-      "created_at": "2026-12-17T10:07:48Z"
+      "run_url": "https://github.com/latest-debs/git-delta-debian/actions/runs/50120070713",
+      "created_at": "2026-12-17T17:57:39Z"
     },
     {
       "name": "zoxide-debian",
@@ -458,8 +458,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/du-dust-debian/actions/runs/50026367148",
-      "created_at": "2026-12-17T09:59:26Z"
+      "run_url": "https://github.com/latest-debs/du-dust-debian/actions/runs/50119849101",
+      "created_at": "2026-12-17T17:56:33Z"
     },
     {
       "name": "xh-debian",
@@ -468,8 +468,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/xh-debian/actions/runs/50028272525",
-      "created_at": "2026-12-17T10:09:43Z"
+      "run_url": "https://github.com/latest-debs/xh-debian/actions/runs/50120111781",
+      "created_at": "2026-12-17T17:57:54Z"
     },
     {
       "name": "atuin-debian",
@@ -478,8 +478,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/atuin-debian/actions/runs/50027912298",
-      "created_at": "2026-12-17T10:07:43Z"
+      "run_url": "https://github.com/latest-debs/atuin-debian/actions/runs/50120079156",
+      "created_at": "2026-12-17T17:57:43Z"
     },
     {
       "name": "k9s-debian",
@@ -518,8 +518,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/starship-debian/actions/runs/50028319648",
-      "created_at": "2026-12-17T10:09:59Z"
+      "run_url": "https://github.com/latest-debs/starship-debian/actions/runs/50120114866",
+      "created_at": "2026-12-17T17:57:55Z"
     },
     {
       "name": "fzf-debian",
@@ -538,8 +538,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/fd-debian/actions/runs/50027943097",
-      "created_at": "2026-12-17T10:07:53Z"
+      "run_url": "https://github.com/latest-debs/fd-debian/actions/runs/50120072453",
+      "created_at": "2026-12-17T17:57:40Z"
     },
     {
       "name": "ripgrep-debian",
@@ -578,8 +578,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/deno-debian/actions/runs/50028716424",
-      "created_at": "2026-12-17T10:12:05Z"
+      "run_url": "https://github.com/latest-debs/deno-debian/actions/runs/50120190954",
+      "created_at": "2026-12-17T17:58:17Z"
     },
     {
       "name": "bun-debian",
@@ -588,8 +588,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/bun-debian/actions/runs/50027987374",
-      "created_at": "2026-12-17T10:08:08Z"
+      "run_url": "https://github.com/latest-debs/bun-debian/actions/runs/50120082389",
+      "created_at": "2026-12-17T17:57:44Z"
     },
     {
       "name": "ruff-debian",
@@ -598,8 +598,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/ruff-debian/actions/runs/50027305444",
-      "created_at": "2026-12-17T10:04:29Z"
+      "run_url": "https://github.com/latest-debs/ruff-debian/actions/runs/50119978022",
+      "created_at": "2026-12-17T17:57:12Z"
     },
     {
       "name": "lazygit-debian",
@@ -608,8 +608,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/lazygit-debian/actions/runs/50026159967",
-      "created_at": "2026-12-17T09:58:14Z"
+      "run_url": "https://github.com/latest-debs/lazygit-debian/actions/runs/50119811106",
+      "created_at": "2026-12-17T17:56:21Z"
     },
     {
       "name": "eza-debian",
@@ -628,8 +628,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/vite-plus-debian/actions/runs/50028491740",
-      "created_at": "2026-12-17T10:10:53Z"
+      "run_url": "https://github.com/latest-debs/vite-plus-debian/actions/runs/50120142535",
+      "created_at": "2026-12-17T17:58:02Z"
     },
     {
       "name": "uv-debian",
