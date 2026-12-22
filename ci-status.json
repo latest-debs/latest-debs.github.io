@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:10:01Z",
+  "generated_at": "2026-12-22T18:57:05Z",
   "repos": [
     {
       "name": "latest-debs.github.io",
@@ -8,8 +8,8 @@
       "conclusion": null,
       "status": "in_progress",
       "branch": "main",
-      "run_url": "https://github.com/latest-debs/latest-debs.github.io/actions/runs/51042273341",
-      "created_at": "2026-12-22T11:09:47Z"
+      "run_url": "https://github.com/latest-debs/latest-debs.github.io/actions/runs/51142382380",
+      "created_at": "2026-12-22T18:56:51Z"
     },
     {
       "name": "apt-repo",
@@ -18,8 +18,8 @@
       "conclusion": "success",
       "status": "completed",
       "branch": "gh-pages",
-      "run_url": "https://github.com/latest-debs/apt-repo/actions/runs/50938386020",
-      "created_at": "2026-12-22T00:47:11Z"
+      "run_url": "https://github.com/latest-debs/apt-repo/actions/runs/51078179846",
+      "created_at": "2026-12-22T14:09:22Z"
     },
     {
       "name": "quickshell-debian",
