@@ -4,9 +4,23 @@
   <link href="https://latest-debs.github.io/"/>
   <link rel="self" href="https://latest-debs.github.io/feed.xml"/>
   <id>https://latest-debs.github.io/feed.xml</id>
-  <updated>2026-12-22T10:31:14Z</updated>
+  <updated>2026-12-22T19:37:13Z</updated>
   <author><name>latest-debs</name></author>
   <subtitle>Latest dev tools, packaged for Debian — automatically. One entry per release published to the apt channel.</subtitle>
+  <entry>
+    <id>https://github.com/latest-debs/deno-debian/releases/tag/v2.9.10%2B1</id>
+    <title>deno v2.9.10+1</title>
+    <link href="https://github.com/latest-debs/deno-debian/releases/tag/v2.9.10%2B1"/>
+    <updated>2026-12-22T19:37:13Z</updated>
+    <content type="html">&lt;p&gt;latest-debs published &lt;strong&gt;deno&lt;/strong&gt; &lt;code&gt;v2.9.10+1&lt;/code&gt;. Install with &lt;code&gt;sudo apt install deno&lt;/code&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://github.com/latest-debs/oh-my-posh-debian/releases/tag/v33.4.4%2B1</id>
+    <title>oh-my-posh v33.4.4+1</title>
+    <link href="https://github.com/latest-debs/oh-my-posh-debian/releases/tag/v33.4.4%2B1"/>
+    <updated>2026-12-22T19:30:14Z</updated>
+    <content type="html">&lt;p&gt;latest-debs published &lt;strong&gt;oh-my-posh&lt;/strong&gt; &lt;code&gt;v33.4.4+1&lt;/code&gt;. Install with &lt;code&gt;sudo apt install oh-my-posh&lt;/code&gt;.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://github.com/latest-debs/oh-my-posh-debian/releases/tag/v33.4.3%2B1</id>
     <title>oh-my-posh v33.4.3+1</title>
@@ -412,19 +426,5 @@
     <link href="https://github.com/latest-debs/atuin-debian/releases/tag/v18.26.0%2B1"/>
     <updated>2026-12-04T04:38:06Z</updated>
     <content type="html">&lt;p&gt;latest-debs published &lt;strong&gt;atuin&lt;/strong&gt; &lt;code&gt;v18.26.0+1&lt;/code&gt;. Install with &lt;code&gt;sudo apt install atuin&lt;/code&gt;.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/latest-debs/jj-debian/releases/tag/v0.48.0%2B1</id>
-    <title>jj v0.48.0+1</title>
-    <link href="https://github.com/latest-debs/jj-debian/releases/tag/v0.48.0%2B1"/>
-    <updated>2026-12-04T04:36:02Z</updated>
-    <content type="html">&lt;p&gt;latest-debs published &lt;strong&gt;jj&lt;/strong&gt; &lt;code&gt;v0.48.0+1&lt;/code&gt;. Install with &lt;code&gt;sudo apt install jj&lt;/code&gt;.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/latest-debs/pnpm-debian/releases/tag/v12.26.0%2B1</id>
-    <title>pnpm v12.26.0+1</title>
-    <link href="https://github.com/latest-debs/pnpm-debian/releases/tag/v12.26.0%2B1"/>
-    <updated>2026-12-04T04:33:30Z</updated>
-    <content type="html">&lt;p&gt;latest-debs published &lt;strong&gt;pnpm&lt;/strong&gt; &lt;code&gt;v12.26.0+1&lt;/code&gt;. Install with &lt;code&gt;sudo apt install pnpm&lt;/code&gt;.&lt;/p&gt;</content>
   </entry>
 </feed>
